@@ -1,0 +1,6 @@
+@AccountAuth_HostAddress = http://localhost:5262
+
+GET {{AccountAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
